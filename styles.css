@@ -11,7 +11,7 @@
     line-height: 1.6;
     color: #222;
     overflow-x: hidden;
-    background: url('assets/images/background.png') no-repeat center center fixed;
+    background: url('./assets/images/background.png') no-repeat center center fixed;
     background-size: cover;
     position: relative;
     animation: bgMove 30s linear infinite;
@@ -122,6 +122,7 @@
     justify-content: center;
     color: white;
     position: relative;
+    z-index: 1;
     padding: 120px 2rem 80px;
     overflow: hidden;
   }
@@ -165,6 +166,7 @@
     font-size: 0.85rem;
     color: #b0bec5;
     margin-bottom: 1.5rem;
+    opacity: 1;
     animation: fadeInUp 0.8s ease forwards;
   }
 
@@ -187,7 +189,8 @@
     color: #90a4ae;
     margin-bottom: 0.5rem;
     font-weight: 400;
-    animation: fadeInUp 0.8s ease 0.1s both;
+    opacity: 1;
+    animation: fadeInUp 0.8s ease 0.1s forwards;
   }
 
   .hero-name {
@@ -197,14 +200,16 @@
     margin-bottom: 1rem;
     color: #ffffff;
     letter-spacing: -0.02em;
-    animation: fadeInUp 0.8s ease 0.2s both;
+    opacity: 1;
+    animation: fadeInUp 0.8s ease 0.2s forwards;
   }
 
   .hero-role-primary {
     font-size: 1.15rem;
     color: #cfd8dc;
     margin-bottom: 0.4rem;
-    animation: fadeInUp 0.8s ease 0.3s both;
+    opacity: 1;
+    animation: fadeInUp 0.8s ease 0.3s forwards;
   }
 
   .hero-role-secondary {
@@ -212,7 +217,8 @@
     font-weight: 600;
     margin-bottom: 1.25rem;
     min-height: 2rem;
-    animation: fadeInUp 0.8s ease 0.4s both;
+    opacity: 1;
+    animation: fadeInUp 0.8s ease 0.4s forwards;
   }
 
   .role-highlight {
@@ -235,7 +241,8 @@
     line-height: 1.7;
     max-width: 480px;
     margin-bottom: 2rem;
-    animation: fadeInUp 0.8s ease 0.5s both;
+    opacity: 1;
+    animation: fadeInUp 0.8s ease 0.5s forwards;
   }
 
   .hero-buttons {
@@ -243,7 +250,8 @@
     flex-wrap: wrap;
     gap: 1rem;
     margin-bottom: 2rem;
-    animation: fadeInUp 0.8s ease 0.6s both;
+    opacity: 1;
+    animation: fadeInUp 0.8s ease 0.6s forwards;
   }
 
   .hero-btn {
@@ -285,7 +293,8 @@
     display: flex;
     flex-wrap: wrap;
     gap: 0.6rem;
-    animation: fadeInUp 0.8s ease 0.7s both;
+    opacity: 1;
+    animation: fadeInUp 0.8s ease 0.7s forwards;
   }
 
   .hero-tech-tag {
@@ -315,7 +324,8 @@
     align-items: center;
     justify-content: center;
     min-height: 420px;
-    animation: fadeInUp 1s ease 0.4s both;
+    opacity: 1;
+    animation: fadeInUp 1s ease 0.4s forwards;
   }
 
   .hero-photo-wrapper {
@@ -450,6 +460,22 @@
     margin-top: 0.15rem;
   }
   
+  @media (prefers-reduced-motion: reduce) {
+    .hero-badge,
+    .hero-greeting,
+    .hero-name,
+    .hero-role-primary,
+    .hero-role-secondary,
+    .hero-description,
+    .hero-buttons,
+    .hero-tech-tags,
+    .hero-visual {
+      opacity: 1 !important;
+      animation: none !important;
+      transform: none !important;
+    }
+  }
+
   /* Sections */
   section {
     padding: 80px 0;

@@ -4,7 +4,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Ardy Damar Amalludin - Portfolio</title>
-    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="./styles.css?v=3" id="site-css">
+    <script>
+        (function () {
+            if (location.hostname.endsWith('github.io')) {
+                var match = location.pathname.match(/^\/([^/]+)/);
+                if (match) {
+                    document.getElementById('site-css').href = '/' + match[1] + '/styles.css?v=3';
+                }
+            }
+        })();
+    </script>
 </head>
 <body>
     <!-- Header -->
@@ -74,7 +84,7 @@
                 </div>
                 <div class="hero-photo-wrapper">
                     <div class="hero-photo-ring"></div>
-                    <img src="assets/images/profil.jpeg" alt="Ardy Damar Amalludin">
+                    <img src="./assets/images/profil.jpeg" alt="Ardy Damar Amalludin">
                     <span class="float-icon float-icon-1">⚡</span>
                     <span class="float-icon float-icon-2">💻</span>
                     <span class="float-icon float-icon-3">⭐</span>
@@ -97,7 +107,7 @@
         <h2 class="section-title fade-in">About Me</h2>
         <div class="about-content fade-in">
             <div class="about-image">
-                <img src="assets/images/profil.jpeg" alt="Ardy Damar Amalludin">
+                <img src="./assets/images/profil.jpeg" alt="Ardy Damar Amalludin">
             </div>
             <div class="about-text">
                 <h3>Lulusan Sistem Informasi</h3>
@@ -206,7 +216,7 @@
         <div class="projects-grid fade-in">
             <div class="project-card">
                 <div class="project-image">
-                    <img src="assets/images/Project 2.png" alt="LINKAN.ID">
+                    <img src="./assets/images/Project 2.png" alt="LINKAN.ID">
                 </div>
                 <div class="project-content">
                     <h4>Sistem Penjualan Digital LINKAN.ID</h4>
@@ -236,7 +246,7 @@
 
             <div class="project-card">
                 <div class="project-image">
-                    <img src="assets/images/Project Muara.png" alt="Project Muara">
+                    <img src="./assets/images/Project Muara.png" alt="Project Muara">
                 </div>
                 <div class="project-content">
                     <h4>Sistem Informasi Manajemen Kos Berbasis Web</h4>
@@ -264,7 +274,7 @@
 
             <div class="project-card">
                 <div class="project-image">
-                    <img src="assets/images/Project 1.jpeg" alt="Project 1">
+                    <img src="./assets/images/Project 1.jpeg" alt="Project 1">
                 </div>
                 <div class="project-content">
                     <h4>Sistem Informasi dan Pengendalian Stok Barang Berbasis Macro Excel</h4>
