@@ -316,6 +316,10 @@
   .tag-bootstrap { background: #7952b3; }
   .tag-js        { background: #f7df1e; color: #1a1a1a; }
   .tag-git       { background: #f05032; }
+  .tag-excel     { background: #228B22; color: #1a1a1a; }
+  .tag-figma     { background: #f24e1e; }
+  .tag-wordpress { background: #21759b; }
+  .tag-word      { background: #2b579a; }
 
   /* Hero Visual (Right Column) */
   .hero-visual {
