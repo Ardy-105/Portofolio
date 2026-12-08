@@ -1,21 +1,25 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Portofolio Ardy Damar Amalludin, lulusan D3 Sistem Informasi Politeknik Negeri Subang. Web Developer dan Document Control.">
     <title>Ardy Damar Amalludin - Portfolio</title>
-    <link rel="stylesheet" href="./styles.css?v=3" id="site-css">
+    <link rel="stylesheet" href="./styles.css?v=4" id="site-css">
     <script>
         (function () {
             if (location.hostname.endsWith('github.io')) {
                 var match = location.pathname.match(/^\/([^/]+)/);
                 if (match) {
-                    document.getElementById('site-css').href = '/' + match[1] + '/styles.css?v=3';
+                    document.getElementById('site-css').href = '/' + match[1] + '/styles.css?v=4';
                 }
             }
         })();
     </script>
 </head>
+
 <body>
     <!-- Header -->
     <header>
@@ -26,6 +30,7 @@
                 <li><a href="#home">Home</a></li>
                 <li><a href="#about">About</a></li>
                 <li><a href="#education">Education</a></li>
+                <li><a href="#experience">Experience</a></li>
                 <li><a href="#skills">Skills</a></li>
                 <li><a href="#projects">Projects</a></li>
                 <li><a href="#contact">Contact</a></li>
@@ -50,19 +55,34 @@
                 <h1 class="hero-name">ARDY DAMAR<br>AMALLUDIN</h1>
                 <p class="hero-role-primary">Fresh Graduate Sistem Informasi</p>
                 <p class="hero-role-secondary">
-                    <span class="role-highlight">Web Developer | System Analyst</span><span class="role-cursor">|</span>
+                    <span class="role-highlight">Web Developer | Document Control</span><span
+                        class="role-cursor">|</span>
                 </p>
                 <p class="hero-description">
-                    Saya mengembangkan aplikasi web modern menggunakan Laravel, PHP, MySQL, dan JavaScript.
+                    Saya mengembangkan aplikasi web dengan Laravel, PHP, MySQL, dan JavaScript, serta berpengalaman
+                    dalam pengendalian dokumen proyek.
                 </p>
                 <div class="hero-buttons">
                     <a href="#projects" class="hero-btn hero-btn-primary">
                         View Projects
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 12h14M12 5l7 7-7 7"/></svg>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M5 12h14M12 5l7 7-7 7" />
+                        </svg>
                     </a>
                     <a href="#contact" class="hero-btn hero-btn-secondary">
                         Contact Me
-                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
+                        </svg>
+                    </a>
+                    <a href="./assets/CV_Ardy_Damar_Amalludin.pdf" class="hero-btn hero-btn-secondary" download>
+                        Download CV
+                        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+                            stroke-width="2">
+                            <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4M7 10l5 5 5-5M12 15V3" />
+                        </svg>
                     </a>
                 </div>
                 <div class="hero-tech-tags">
@@ -70,8 +90,10 @@
                     <span class="hero-tech-tag tag-php">PHP</span>
                     <span class="hero-tech-tag tag-mysql">MySQL</span>
                     <span class="hero-tech-tag tag-js">JavaScript</span>
+                    <span class="hero-tech-tag tag-wordpress">WordPress</span>
                     <span class="hero-tech-tag tag-git">Git</span>
                     <span class="hero-tech-tag tag-excel">Excel</span>
+                    <span class="hero-tech-tag tag-word">Word</span>
                     <span class="hero-tech-tag tag-figma">Figma</span>
                 </div>
             </div>
@@ -92,7 +114,7 @@
                     <span class="float-icon float-icon-4">🚀</span>
                 </div>
                 <div class="hero-stat stat-left">
-                    <span class="stat-number">3+</span>
+                    <span class="stat-number">5</span>
                     <span class="stat-label">Projects</span>
                 </div>
                 <div class="hero-stat stat-right">
@@ -112,24 +134,94 @@
             </div>
             <div class="about-text">
                 <h3>Lulusan Sistem Informasi</h3>
-                <p>Saya seorang lulusan D3 Sistem Informasi dari Politeknik Negeri Subang, Jurusan Teknologi Informasi dan Komputer. Memiliki keterampilan di bidang infrastruktur jaringan, sistem operasi, analisis kebutuhan bisnis untuk pengembangan sistem, serta kemampuan dalam membangun sistem berbasis web mulai dari perancangan, pengembangan, hingga implementasi. Berpengalaman dalam melakukan monitoring dan troubleshooting jaringan dan implementasi solusi keamanan jaringan. Selama masa studi, saya menyelesaikan proyek akhir berupa sistem presensi tutor berbasis web dengan geolocation dan verifikasi foto menggunakan Laravel. Terbiasa bekerja dalam tim maupun mandiri, memiliki kemampuan komunikasi yang baik serta mampu menyusun dokumentasi teknis secara detail. Siap berkontribusi dalam mendukung operasional TI dan pengembangan sistem yang efektif di lingkungan kerja.</p>
+                <p>Lulusan D3 Sistem Informasi Politeknik Negeri Subang dengan pengalaman di bidang pengendalian dokumen
+                    proyek dan pengembangan aplikasi berbasis web. Terampil mengolah data dan menyusun laporan
+                    menggunakan Microsoft Excel dan Word, memeriksa kelengkapan dokumen, melakukan revisi, serta
+                    berkoordinasi dengan tim terkait hingga proses submission. Memiliki keterampilan di bidang web
+                    development (Laravel, WordPress, MySQL), jaringan komputer (troubleshooting, monitoring, konfigurasi
+                    VLAN), serta analisis kebutuhan dan desain sistem. Selama masa studi, saya menyelesaikan proyek
+                    akhir berupa sistem presensi tutor berbasis web dengan geolocation dan verifikasi foto menggunakan
+                    Laravel. Berpengalaman memimpin tim proyek, terbiasa bekerja secara mandiri maupun kolaboratif, dan
+                    mampu menyusun dokumentasi teknis secara detail. Siap berkontribusi dalam mendukung operasional TI,
+                    administrasi dokumen, dan pengembangan sistem di lingkungan kerja.</p>
             </div>
         </div>
     </section>
 
     <!-- Education Section -->
     <section id="education" class="education">
-        <h2 class="section-title fade-in">Education</h2>
+        <h2 class="section-title fade-in">Education &amp; Certifications</h2>
         <div class="education-content fade-in">
             <div class="education-item">
                 <h3>Politeknik Negeri Subang</h3>
-                <p>Sistem Informasi</p>
-                <p>2023 - Sekarang</p>
+                <p>D3 Sistem Informasi</p>
+                <p>2023 - 2026</p>
             </div>
             <div class="education-item">
                 <h3>SMK Negeri 1 Cipunagara</h3>
                 <p>Teknik Komputer dan Jaringan</p>
                 <p>2020 - 2023</p>
+            </div>
+        </div>
+        <div class="education-content fade-in" style="margin-top:2rem;">
+            <div class="education-item">
+                <h3>Microsoft Office Specialist - Excel 2019 Associate</h3>
+                <p>Microsoft</p>
+                <p>Oktober 2023</p>
+            </div>
+            <div class="education-item">
+                <h3>Sertifikat Kompetensi: Teknik Komputer dan Informatika (KKNI Level II)</h3>
+                <p>BNSP &amp; LSP SMK Negeri 1 Cipunagara</p>
+                <p>Mei 2023</p>
+            </div>
+            <div class="education-item">
+                <h3>Bootcamp Technopreneurship</h3>
+                <p>Politeknik Negeri Subang</p>
+                <p>Oktober 2024</p>
+            </div>
+            <div class="education-item">
+                <h3>Webinar Strategic IT Infrastructure Implementation Planning</h3>
+                <p>SUHU</p>
+                <p>Februari 2025</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience Section -->
+    <section id="experience" class="education">
+        <h2 class="section-title fade-in">Experience</h2>
+        <div class="education-content fade-in">
+            <div class="education-item">
+                <h3>Document Control</h3>
+                <p>PT Technodrives - Proyek Microsoft Data Center</p>
+                <p>Agustus 2026 - Desember 2026</p>
+                <ul style="margin-left:1.2rem;color:#666;">
+                    <li>Mengelola data dan foto dokumentasi pekerjaan dari tim lapangan dengan Microsoft Excel dan Word,
+                        lalu menyusunnya menjadi laporan PDF.</li>
+                    <li>Memeriksa kelengkapan dan kesesuaian informasi dokumen, serta meminta data atau foto tambahan.
+                    </li>
+                    <li>Merevisi laporan berdasarkan temuan atau masukan, lalu melakukan submission kepada pihak
+                        terkait.</li>
+                </ul>
+            </div>
+            <div class="education-item">
+                <h3>Web Developer (Praktik Kerja Lapangan)</h3>
+                <p>PT Indiga Nusa Digitama</p>
+                <p>Agustus 2025 - Januari 2026</p>
+                <ul style="margin-left:1.2rem;color:#666;">
+                    <li>Mengembangkan situs web penjualan dan situs profil perusahaan menggunakan WordPress.</li>
+                    <li>Memelihara dan memperbaiki sistem pada aplikasi web berbasis Laravel.</li>
+                </ul>
+            </div>
+            <div class="education-item">
+                <h3>Design Grafis &amp; IT Support (Praktik Kerja Lapangan)</h3>
+                <p>CV Printshop Digital Printing</p>
+                <p>Maret 2022 - Juni 2022</p>
+                <ul style="margin-left:1.2rem;color:#666;">
+                    <li>Mendesain banner, brosur, dan materi promosi menggunakan Canva.</li>
+                    <li>Troubleshooting jaringan lokal dan koneksi internet untuk mendukung operasional.</li>
+                    <li>Mengatur dan mencetak dokumen pelanggan serta memeriksa kualitas hasil cetak.</li>
+                </ul>
             </div>
         </div>
     </section>
@@ -141,15 +233,16 @@
             <div class="skills-chart">
                 <div class="skill-category">
                     <div class="skill-info">
-                        <span>Networking Monitoring</span>
-                        <span>70%</span>
+                        <span>Document Control &amp; Office</span>
+                        <span>80%</span>
                     </div>
                     <div class="skill-progress">
-                        <div class="skill-fill" data-width="70%" style="background: #ff6600;"></div>
+                        <div class="skill-fill" data-width="80%" style="background: #ff6600;"></div>
                     </div>
                     <ul style="margin-top:1rem;">
-                        <li>Packet Tracer</li>
-                        <li>MikroTik</li>
+                        <li>Document Control</li>
+                        <li>Microsoft Excel, Word, PowerPoint</li>
+                        <li>Macro VBA</li>
                     </ul>
                 </div>
                 <div class="skill-category">
@@ -163,6 +256,22 @@
                     <ul style="margin-top:1rem;">
                         <li>HTML, CSS, JavaScript</li>
                         <li>PHP, Laravel</li>
+                        <li>WordPress</li>
+                    </ul>
+                </div>
+                <div class="skill-category">
+                    <div class="skill-info">
+                        <span>Networking Monitoring</span>
+                        <span>70%</span>
+                    </div>
+                    <div class="skill-progress">
+                        <div class="skill-fill" data-width="70%" style="background: #ff6600;"></div>
+                    </div>
+                    <ul style="margin-top:1rem;">
+                        <li>Network Troubleshooting</li>
+                        <li>VLAN Configuration</li>
+                        <li>Packet Tracer</li>
+                        <li>MikroTik</li>
                     </ul>
                 </div>
                 <div class="skill-category">
@@ -174,6 +283,7 @@
                         <div class="skill-fill" data-width="70%" style="background: #ff6600;"></div>
                     </div>
                     <ul style="margin-top:1rem;">
+                        <li>Requirement Gathering</li>
                         <li>UML</li>
                         <li>Flowchart</li>
                         <li>ERD</li>
@@ -203,6 +313,7 @@
                     </div>
                     <ul style="margin-top:1rem;">
                         <li>Canva</li>
+                        <li>Figma</li>
                         <li>CorelDraw</li>
                         <li>Photoshop</li>
                     </ul>
@@ -217,12 +328,36 @@
         <div class="projects-grid fade-in">
             <div class="project-card">
                 <div class="project-image">
+                    <img src="./assets/images/Proyek Akhir.png" alt="Sistem Presensi Geolocation dan Foto Verifikasi"
+                        onerror="this.style.display='none'">
+                </div>
+                <div class="project-content">
+                    <h4>Sistem Presensi Tutor Berbasis Geolocation dan Foto Verifikasi</h4>
+                    <p>Proyek Akhir (Februari 2026 - Juni 2026). Sistem presensi berbasis web yang mencatat koordinat
+                        GPS dan memverifikasi foto untuk mendukung validasi kehadiran tutor.</p>
+
+                    <div class="project-tech">
+                        <h5>Technologies Used:</h5>
+                        <div class="tech-tags">
+                            <span class="tech-tag">PHP</span>
+                            <span class="tech-tag">Laravel</span>
+                            <span class="tech-tag">Geolocation (GPS)</span>
+                            <span class="tech-tag">Foto Verifikasi</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="project-image">
                     <img src="./assets/images/Project 2.png" alt="LINKAN.ID">
                 </div>
                 <div class="project-content">
                     <h4>Sistem Penjualan Digital LINKAN.ID</h4>
-                    <p>Sistem Penjualan Digital yang memudahkan pembeli untuk membeli produk dari berbagai toko online.</p>
-                    
+                    <p>Sistem Penjualan Digital yang memudahkan pembeli untuk membeli produk dari berbagai toko online.
+                    </p>
+                    <p><strong>Peran:</strong> Front-End Developer dan analisis kebutuhan sistem.</p>
+
                     <div class="project-tech">
                         <h5>Technologies Used:</h5>
                         <div class="tech-tags">
@@ -235,7 +370,7 @@
                             <span class="tech-tag">Blade</span>
                         </div>
                     </div>
-                    
+
                     <div class="project-links">
                         <a href="https://github.com/Ardy-105/LINKAN_ID" class="project-link github-link">
                             <span class="github-icon">🐙</span>
@@ -251,8 +386,10 @@
                 </div>
                 <div class="project-content">
                     <h4>Sistem Informasi Manajemen Kos Berbasis Web</h4>
-                    <p>Sistem Informasi Manajemen Kos Berbasis Web yang memudahkan pemilik kos untuk mengelola data kos dan penyewa.</p>
-                    
+                    <p>Sistem Informasi Manajemen Kos Berbasis Web yang memudahkan pemilik kos untuk mengelola data kos
+                        dan penyewa.</p>
+                    <p><strong>Peran:</strong> Ketua tim dan pengembangan antarmuka aplikasi.</p>
+
                     <div class="project-tech">
                         <h5>Technologies Used:</h5>
                         <div class="tech-tags">
@@ -263,7 +400,7 @@
                             <span class="tech-tag">JavaScript</span>
                         </div>
                     </div>
-                    
+
                     <div class="project-links">
                         <a href="https://github.com/Ardy-105/Project-Muara" class="project-link github-link">
                             <span class="github-icon">🐙</span>
@@ -279,8 +416,10 @@
                 </div>
                 <div class="project-content">
                     <h4>Sistem Informasi dan Pengendalian Stok Barang Berbasis Macro Excel</h4>
-                    <p>Sistem Informasi dan Pengendalian Stok Barang Berbasis Macro Excel yang memudahkan pemilik toko untuk mengelola data stok barang.</p>
-                    
+                    <p>Sistem Informasi dan Pengendalian Stok Barang Berbasis Macro Excel yang memudahkan pemilik toko
+                        untuk mengelola data stok barang.</p>
+                    <p><strong>Peran:</strong> Ketua tim, pengembangan back-end, dan dokumentasi teknis sistem.</p>
+
                     <div class="project-tech">
                         <h5>Technologies Used:</h5>
                         <div class="tech-tags">
@@ -311,19 +450,22 @@
                 </div>
                 <div class="contact-item">
                     <i>📍</i>
-                    <span>Kp. Cisuri, RT.05/RW.03, Margahayu, Pagaden Barat, Subang, Jawa Barat, 41252</span>
+                    <span>Subang, Jawa Barat</span>
                 </div>
                 <div class="contact-item">
                     <i>🔗</i>
-                    <span><a href="https://linkedin.com/in/ardy-damar-a889b131a/" style="color:#000000;text-decoration:underline;">LinkedIn</a></span>
+                    <span><a href="https://linkedin.com/in/ardy-damar-a889b131a/"
+                            style="color:#000000;text-decoration:underline;">LinkedIn</a></span>
                 </div>
                 <div class="contact-item">
                     <i>🐙</i>
-                    <span><a href="https://github.com/Ardy-105" style="color:#000000;text-decoration:underline;">GitHub</a></span>
+                    <span><a href="https://github.com/Ardy-105"
+                            style="color:#000000;text-decoration:underline;">GitHub</a></span>
                 </div>
                 <div class="contact-item">
                     <i>📸</i>
-                    <span><a href="https://www.instagram.com/ardy.dhamar/?next=%2F" style="color:#000000;text-decoration:underline;">Instagram</a></span>
+                    <span><a href="https://www.instagram.com/ardy.dhamar/?next=%2F"
+                            style="color:#000000;text-decoration:underline;">Instagram</a></span>
                 </div>
             </div>
             <form class="contact-form">
@@ -338,7 +480,8 @@
                 <input type="hidden" name="title" value="New Message from Portfolio Website">
                 <div class="form-group">
                     <label for="message">Message</label>
-                    <textarea id="message" name="message" rows="5" placeholder="Your message here..." required></textarea>
+                    <textarea id="message" name="message" rows="5" placeholder="Your message here..."
+                        required></textarea>
                 </div>
                 <button type="submit" class="submit-btn">Send Message</button>
             </form>
@@ -422,7 +565,7 @@
         });
 
         // Inisialisasi EmailJS
-        (function(){
+        (function () {
             emailjs.init("YO3RRFdA41q02MARba8");
         })();
 
@@ -468,13 +611,13 @@
 
             // Kirim ke EmailJS menggunakan object data
             emailjs.send('service_8npqb9f', 'template_a9eiy9q', data)
-                .then(function() {
+                .then(function () {
                     feedbackMsg.textContent = "Thank you for your message! I'll get back to you soon.";
                     feedbackMsg.style.color = '#27ae60';
                     submitBtn.textContent = originalText;
                     submitBtn.disabled = false;
                     contactForm.reset();
-                }, function(error) {
+                }, function (error) {
                     feedbackMsg.textContent = 'Failed to send message. Please try again later.';
                     feedbackMsg.style.color = '#e74c3c';
                     submitBtn.textContent = originalText;
@@ -486,7 +629,7 @@
         contactForm.addEventListener('submit', handleSubmit);
 
         // Tutup menu jika klik X di sidebar
-        document.addEventListener('click', function(e) {
+        document.addEventListener('click', function (e) {
             if (
                 navLinks.classList.contains('active') &&
                 e.target === navLinks // klik di area sidebar
@@ -506,7 +649,7 @@
         // Animasi logo dinamis saat scroll
         const logo = document.querySelector('.logo');
         window.addEventListener('scroll', () => {
-            if(window.scrollY > 50) {
+            if (window.scrollY > 50) {
                 logo.style.transform = 'scale(0.92)';
                 logo.style.color = '#3498db';
             } else {
@@ -516,4 +659,5 @@
         });
     </script>
 </body>
+
 </html>
